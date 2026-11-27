@@ -1,0 +1,14 @@
+/build/
+/dist/
+/release/
+/legacy-local/
+__pycache__/
+*.py[cod]
+*.spec
+*.dcm
+*.DCM
+DICOMDIR
+*_Initialize/
+
+/_test_work/
+/build-output.tmp
